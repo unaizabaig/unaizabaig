@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi,I'm Unaiza Baig!👋
+🎓Student | aspiring digital marketer
 
-<!--
-**unaizabaig/unaizabaig** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻I'm learning Web Development and exploring the digital world.
 
-Here are some ideas to get you started:
+### About Me
+- 📓 Learning Digital Marketing
+- 🌐 Exploring HTML,CSS & JavaScript
+- 🎨 Intersted in creativity and technology
+- 🚀 open to learning opportunities,internships and collaborations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- Digital Marketing
+- HTML
+- CSS
+- JavaScript
+
+  ### Goals
+  To improve my skills,build creative projects and grow professionally.
+
+  Thanks for visiting my profile!✨
+
